@@ -1,1 +1,1 @@
-Welcome to the young wiki!
+Welcome to Young 
